@@ -3852,6 +3852,18 @@
     "debutMandat": "2024-07-07"
   },
   {
+    "id": "PA793644",
+    "civilite": "M.",
+    "prenom": "Laurent",
+    "nom": "Leclercq",
+    "groupe": "PO840056",
+    "departement": "Eure-et-Loir",
+    "numCirconscription": "4",
+    "region": "Centre-Val de Loire",
+    "placeHemicycle": null,
+    "debutMandat": "2024-07-07"
+  },
+  {
     "id": "PA335612",
     "civilite": "M.",
     "prenom": "Jean-Paul",
@@ -6633,18 +6645,6 @@
     "numCirconscription": "2",
     "region": "Normandie",
     "placeHemicycle": 260,
-    "debutMandat": "2024-07-07"
-  },
-  {
-    "id": "PA331582",
-    "civilite": "M.",
-    "prenom": "Philippe",
-    "nom": "Vigier",
-    "groupe": "PO845454",
-    "departement": "Eure-et-Loir",
-    "numCirconscription": "4",
-    "region": "Centre-Val de Loire",
-    "placeHemicycle": 350,
     "debutMandat": "2024-07-07"
   },
   {
