@@ -988,7 +988,7 @@
     "civilite": "M.",
     "prenom": "Jorys",
     "nom": "Bovet",
-    "groupe": "PO845401",
+    "groupe": "PO840056",
     "departement": "Allier",
     "numCirconscription": "2",
     "region": "Auvergne-Rhône-Alpes",
@@ -3856,11 +3856,11 @@
     "civilite": "M.",
     "prenom": "Laurent",
     "nom": "Leclercq",
-    "groupe": "PO840056",
+    "groupe": "PO845454",
     "departement": "Eure-et-Loir",
     "numCirconscription": "4",
     "region": "Centre-Val de Loire",
-    "placeHemicycle": null,
+    "placeHemicycle": 350,
     "debutMandat": "2024-07-07"
   },
   {
