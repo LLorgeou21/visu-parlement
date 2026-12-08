@@ -1,5 +1,19 @@
 [
   {
+    "numero": "10363",
+    "date": "2026-12-07",
+    "titre": "l'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire).",
+    "seanceRef": "RUANR5L17S2027IDS31110",
+    "dossier": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+    "dossierRef": "DLR5L17N53159",
+    "typeVote": "scrutin public solennel",
+    "resultat": "adopté",
+    "votants": 175,
+    "pour": 124,
+    "contre": 22,
+    "abstentions": 29
+  },
+  {
     "numero": "10362",
     "date": "2026-12-04",
     "titre": "l'ensemble de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",

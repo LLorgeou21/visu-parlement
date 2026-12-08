@@ -1944,6 +1944,18 @@
     "debutMandat": "2024-06-30"
   },
   {
+    "id": "PA793840",
+    "civilite": "Mme",
+    "prenom": "Caroline",
+    "nom": "Devaux",
+    "groupe": "PO840056",
+    "departement": "Gard",
+    "numCirconscription": "2",
+    "region": "Occitanie",
+    "placeHemicycle": null,
+    "debutMandat": "2024-06-30"
+  },
+  {
     "id": "PA841919",
     "civilite": "Mme",
     "prenom": "Dieynaba",
@@ -3428,7 +3440,7 @@
     "departement": "Eure-et-Loir",
     "numCirconscription": "1",
     "region": "Centre-Val de Loire",
-    "placeHemicycle": 266,
+    "placeHemicycle": 268,
     "debutMandat": "2024-07-07"
   },
   {
@@ -3740,7 +3752,7 @@
     "departement": "Finistère",
     "numCirconscription": "1",
     "region": "Bretagne",
-    "placeHemicycle": 268,
+    "placeHemicycle": 256,
     "debutMandat": "2024-07-07"
   },
   {
@@ -4560,18 +4572,6 @@
     "debutMandat": "2024-07-07"
   },
   {
-    "id": "PA719436",
-    "civilite": "M.",
-    "prenom": "Nicolas",
-    "nom": "Meizonnet",
-    "groupe": "PO845401",
-    "departement": "Gard",
-    "numCirconscription": "2",
-    "region": "Occitanie",
-    "placeHemicycle": 20,
-    "debutMandat": "2024-06-30"
-  },
-  {
     "id": "PA719338",
     "civilite": "Mme",
     "prenom": "Graziella",
@@ -4712,7 +4712,7 @@
     "departement": "Essonne",
     "numCirconscription": "5",
     "region": "Ile-de-France",
-    "placeHemicycle": 256,
+    "placeHemicycle": 266,
     "debutMandat": "2024-07-07"
   },
   {
