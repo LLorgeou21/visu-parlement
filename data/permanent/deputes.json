@@ -1944,18 +1944,6 @@
     "debutMandat": "2024-06-30"
   },
   {
-    "id": "PA793840",
-    "civilite": "Mme",
-    "prenom": "Caroline",
-    "nom": "Devaux",
-    "groupe": "PO840056",
-    "departement": "Gard",
-    "numCirconscription": "2",
-    "region": "Occitanie",
-    "placeHemicycle": null,
-    "debutMandat": "2024-06-30"
-  },
-  {
     "id": "PA841919",
     "civilite": "Mme",
     "prenom": "Dieynaba",
@@ -2242,6 +2230,18 @@
     "region": "Ile-de-France",
     "placeHemicycle": 458,
     "debutMandat": "2024-07-07"
+  },
+  {
+    "id": "PA793840",
+    "civilite": "Mme",
+    "prenom": "Caroline",
+    "nom": "Estève Devaux",
+    "groupe": "PO840056",
+    "departement": "Gard",
+    "numCirconscription": "2",
+    "region": "Occitanie",
+    "placeHemicycle": 20,
+    "debutMandat": "2024-06-30"
   },
   {
     "id": "PA841621",
