@@ -1,5 +1,47 @@
 [
   {
+    "numero": "10384",
+    "date": "2026-12-09",
+    "titre": "l'article unique du projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières (première lecture).",
+    "seanceRef": "RUANR5L17S2027IDS31115",
+    "dossier": "Projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières",
+    "dossierRef": "DLR5L17N54567",
+    "typeVote": "scrutin public ordinaire",
+    "resultat": "adopté",
+    "votants": 113,
+    "pour": 74,
+    "contre": 18,
+    "abstentions": 21
+  },
+  {
+    "numero": "10383",
+    "date": "2026-12-09",
+    "titre": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+    "seanceRef": "RUANR5L17S2027IDS31115",
+    "dossier": "Mettre fin au devoir conjugal",
+    "dossierRef": "DLR5L17N53279",
+    "typeVote": "scrutin public solennel",
+    "resultat": "adopté",
+    "votants": 421,
+    "pour": 420,
+    "contre": 0,
+    "abstentions": 1
+  },
+  {
+    "numero": "10382",
+    "date": "2026-12-09",
+    "titre": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+    "seanceRef": "RUANR5L17S2027IDS31115",
+    "dossier": "Projet de loi relatif à la protection des enfants",
+    "dossierRef": "DLR5L17N54372",
+    "typeVote": "scrutin public solennel",
+    "resultat": "adopté",
+    "votants": 464,
+    "pour": 321,
+    "contre": 5,
+    "abstentions": 138
+  },
+  {
     "numero": "10381",
     "date": "2026-12-07",
     "titre": "l'ensemble de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
