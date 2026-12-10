@@ -183,7 +183,7 @@
   },
   "PA841075": {
     "amendementsAuteur": 88,
-    "amendementsCosignataire": 4371,
+    "amendementsCosignataire": 4369,
     "amendementsAdoptes": 9,
     "questionsEcrites": 1,
     "propositionsLoi": 6
@@ -197,7 +197,7 @@
   },
   "PA793314": {
     "amendementsAuteur": 24,
-    "amendementsCosignataire": 3561,
+    "amendementsCosignataire": 3559,
     "amendementsAdoptes": 0,
     "questionsEcrites": 15,
     "propositionsLoi": 1
@@ -288,7 +288,7 @@
   },
   "PA793238": {
     "amendementsAuteur": 17,
-    "amendementsCosignataire": 3679,
+    "amendementsCosignataire": 3677,
     "amendementsAdoptes": 0,
     "questionsEcrites": 28,
     "propositionsLoi": 1
@@ -323,14 +323,14 @@
   },
   "PA796042": {
     "amendementsAuteur": 74,
-    "amendementsCosignataire": 5788,
+    "amendementsCosignataire": 5786,
     "amendementsAdoptes": 12,
     "questionsEcrites": 31,
     "propositionsLoi": 0
   },
   "PA793844": {
     "amendementsAuteur": 51,
-    "amendementsCosignataire": 3852,
+    "amendementsCosignataire": 3850,
     "amendementsAdoptes": 0,
     "questionsEcrites": 14,
     "propositionsLoi": 1
@@ -351,7 +351,7 @@
   },
   "PA841131": {
     "amendementsAuteur": 138,
-    "amendementsCosignataire": 5223,
+    "amendementsCosignataire": 5221,
     "amendementsAdoptes": 6,
     "questionsEcrites": 43,
     "propositionsLoi": 6
@@ -407,7 +407,7 @@
   },
   "PA793928": {
     "amendementsAuteur": 50,
-    "amendementsCosignataire": 4986,
+    "amendementsCosignataire": 4984,
     "amendementsAdoptes": 2,
     "questionsEcrites": 75,
     "propositionsLoi": 6
@@ -463,7 +463,7 @@
   },
   "PA796034": {
     "amendementsAuteur": 110,
-    "amendementsCosignataire": 5496,
+    "amendementsCosignataire": 5494,
     "amendementsAdoptes": 19,
     "questionsEcrites": 22,
     "propositionsLoi": 5
@@ -631,7 +631,7 @@
   },
   "PA793904": {
     "amendementsAuteur": 129,
-    "amendementsCosignataire": 3545,
+    "amendementsCosignataire": 3543,
     "amendementsAdoptes": 12,
     "questionsEcrites": 16,
     "propositionsLoi": 2
@@ -701,7 +701,7 @@
   },
   "PA793330": {
     "amendementsAuteur": 33,
-    "amendementsCosignataire": 3574,
+    "amendementsCosignataire": 3572,
     "amendementsAdoptes": 0,
     "questionsEcrites": 12,
     "propositionsLoi": 1
@@ -715,7 +715,7 @@
   },
   "PA719436": {
     "amendementsAuteur": 78,
-    "amendementsCosignataire": 6778,
+    "amendementsCosignataire": 6776,
     "amendementsAdoptes": 4,
     "questionsEcrites": 50,
     "propositionsLoi": 3
@@ -1171,7 +1171,7 @@
   "PA795516": {
     "amendementsAuteur": 190,
     "amendementsCosignataire": 22914,
-    "amendementsAdoptes": 30,
+    "amendementsAdoptes": 29,
     "questionsEcrites": 26,
     "propositionsLoi": 1
   },
@@ -1246,9 +1246,9 @@
     "propositionsLoi": 3
   },
   "PA794686": {
-    "amendementsAuteur": 614,
+    "amendementsAuteur": 623,
     "amendementsCosignataire": 22564,
-    "amendementsAdoptes": 119,
+    "amendementsAdoptes": 128,
     "questionsEcrites": 45,
     "propositionsLoi": 7
   },
@@ -2114,9 +2114,9 @@
     "propositionsLoi": 2
   },
   "PA841431": {
-    "amendementsAuteur": 921,
+    "amendementsAuteur": 930,
     "amendementsCosignataire": 986,
-    "amendementsAdoptes": 180,
+    "amendementsAdoptes": 189,
     "questionsEcrites": 11,
     "propositionsLoi": 4
   },
@@ -2143,21 +2143,21 @@
   },
   "PA793214": {
     "amendementsAuteur": 164,
-    "amendementsCosignataire": 1394,
+    "amendementsCosignataire": 1380,
     "amendementsAdoptes": 55,
     "questionsEcrites": 9,
     "propositionsLoi": 0
   },
   "PA719286": {
     "amendementsAuteur": 464,
-    "amendementsCosignataire": 1900,
+    "amendementsCosignataire": 1886,
     "amendementsAdoptes": 70,
     "questionsEcrites": 23,
     "propositionsLoi": 3
   },
   "PA721474": {
     "amendementsAuteur": 758,
-    "amendementsCosignataire": 1872,
+    "amendementsCosignataire": 1858,
     "amendementsAdoptes": 129,
     "questionsEcrites": 75,
     "propositionsLoi": 29
@@ -2422,8 +2422,8 @@
     "propositionsLoi": 1
   },
   "PA795664": {
-    "amendementsAuteur": 430,
-    "amendementsCosignataire": 1119,
+    "amendementsAuteur": 475,
+    "amendementsCosignataire": 1135,
     "amendementsAdoptes": 104,
     "questionsEcrites": 6,
     "propositionsLoi": 9
@@ -2646,7 +2646,7 @@
     "propositionsLoi": 1
   },
   "PA719372": {
-    "amendementsAuteur": 469,
+    "amendementsAuteur": 471,
     "amendementsCosignataire": 934,
     "amendementsAdoptes": 30,
     "questionsEcrites": 0,
@@ -2828,7 +2828,7 @@
     "propositionsLoi": 2
   },
   "PA719472": {
-    "amendementsAuteur": 401,
+    "amendementsAuteur": 402,
     "amendementsCosignataire": 1296,
     "amendementsAdoptes": 93,
     "questionsEcrites": 40,
@@ -2843,7 +2843,7 @@
   },
   "PA795908": {
     "amendementsAuteur": 102,
-    "amendementsCosignataire": 831,
+    "amendementsCosignataire": 830,
     "amendementsAdoptes": 63,
     "questionsEcrites": 3,
     "propositionsLoi": 0
@@ -2877,15 +2877,15 @@
     "propositionsLoi": 2
   },
   "PA840235": {
-    "amendementsAuteur": 267,
+    "amendementsAuteur": 268,
     "amendementsCosignataire": 2079,
     "amendementsAdoptes": 77,
     "questionsEcrites": 40,
     "propositionsLoi": 0
   },
   "PA722366": {
-    "amendementsAuteur": 456,
-    "amendementsCosignataire": 1056,
+    "amendementsAuteur": 457,
+    "amendementsCosignataire": 1057,
     "amendementsAdoptes": 110,
     "questionsEcrites": 1,
     "propositionsLoi": 1
@@ -2898,7 +2898,7 @@
     "propositionsLoi": 0
   },
   "PA721024": {
-    "amendementsAuteur": 132,
+    "amendementsAuteur": 133,
     "amendementsCosignataire": 682,
     "amendementsAdoptes": 50,
     "questionsEcrites": 1,
@@ -2919,7 +2919,7 @@
     "propositionsLoi": 3
   },
   "PA721764": {
-    "amendementsAuteur": 179,
+    "amendementsAuteur": 182,
     "amendementsCosignataire": 1196,
     "amendementsAdoptes": 52,
     "questionsEcrites": 4,
@@ -3052,7 +3052,7 @@
     "propositionsLoi": 2
   },
   "PA720146": {
-    "amendementsAuteur": 436,
+    "amendementsAuteur": 445,
     "amendementsCosignataire": 1073,
     "amendementsAdoptes": 59,
     "questionsEcrites": 7,
@@ -3150,7 +3150,7 @@
     "propositionsLoi": 0
   },
   "PA757225": {
-    "amendementsAuteur": 35,
+    "amendementsAuteur": 37,
     "amendementsCosignataire": 1194,
     "amendementsAdoptes": 13,
     "questionsEcrites": 2,
@@ -3404,7 +3404,7 @@
   "PA795100": {
     "amendementsAuteur": 361,
     "amendementsCosignataire": 1485,
-    "amendementsAdoptes": 63,
+    "amendementsAdoptes": 66,
     "questionsEcrites": 11,
     "propositionsLoi": 2
   },
@@ -3613,14 +3613,14 @@
   },
   "PA720976": {
     "amendementsAuteur": 348,
-    "amendementsCosignataire": 2719,
+    "amendementsCosignataire": 2706,
     "amendementsAdoptes": 50,
     "questionsEcrites": 84,
     "propositionsLoi": 1
   },
   "PA720960": {
     "amendementsAuteur": 90,
-    "amendementsCosignataire": 1877,
+    "amendementsCosignataire": 1864,
     "amendementsAdoptes": 13,
     "questionsEcrites": 25,
     "propositionsLoi": 1
@@ -3655,7 +3655,7 @@
   },
   "PA796078": {
     "amendementsAuteur": 503,
-    "amendementsCosignataire": 1721,
+    "amendementsCosignataire": 1707,
     "amendementsAdoptes": 150,
     "questionsEcrites": 1,
     "propositionsLoi": 2
@@ -4061,56 +4061,56 @@
   },
   "PA267763": {
     "amendementsAuteur": 281,
-    "amendementsCosignataire": 2562,
+    "amendementsCosignataire": 2548,
     "amendementsAdoptes": 35,
     "questionsEcrites": 31,
     "propositionsLoi": 0
   },
   "PA719138": {
     "amendementsAuteur": 480,
-    "amendementsCosignataire": 2694,
+    "amendementsCosignataire": 2680,
     "amendementsAdoptes": 45,
     "questionsEcrites": 22,
     "propositionsLoi": 1
   },
   "PA942": {
     "amendementsAuteur": 755,
-    "amendementsCosignataire": 1398,
+    "amendementsCosignataire": 1384,
     "amendementsAdoptes": 163,
     "questionsEcrites": 29,
     "propositionsLoi": 3
   },
   "PA841359": {
     "amendementsAuteur": 310,
-    "amendementsCosignataire": 2068,
+    "amendementsCosignataire": 2054,
     "amendementsAdoptes": 64,
     "questionsEcrites": 62,
     "propositionsLoi": 7
   },
   "PA795244": {
     "amendementsAuteur": 205,
-    "amendementsCosignataire": 2696,
+    "amendementsCosignataire": 2683,
     "amendementsAdoptes": 25,
     "questionsEcrites": 16,
     "propositionsLoi": 1
   },
   "PA841931": {
     "amendementsAuteur": 350,
-    "amendementsCosignataire": 3065,
+    "amendementsCosignataire": 3060,
     "amendementsAdoptes": 50,
     "questionsEcrites": 17,
     "propositionsLoi": 11
   },
   "PA607619": {
     "amendementsAuteur": 214,
-    "amendementsCosignataire": 2585,
+    "amendementsCosignataire": 2571,
     "amendementsAdoptes": 25,
     "questionsEcrites": 113,
     "propositionsLoi": 1
   },
   "PA721486": {
     "amendementsAuteur": 229,
-    "amendementsCosignataire": 1449,
+    "amendementsCosignataire": 1435,
     "amendementsAdoptes": 101,
     "questionsEcrites": 71,
     "propositionsLoi": 17
@@ -4124,28 +4124,28 @@
   },
   "PA721110": {
     "amendementsAuteur": 103,
-    "amendementsCosignataire": 3089,
+    "amendementsCosignataire": 3076,
     "amendementsAdoptes": 12,
     "questionsEcrites": 11,
     "propositionsLoi": 1
   },
   "PA793796": {
     "amendementsAuteur": 724,
-    "amendementsCosignataire": 2602,
+    "amendementsCosignataire": 2589,
     "amendementsAdoptes": 90,
     "questionsEcrites": 44,
     "propositionsLoi": 0
   },
   "PA840817": {
     "amendementsAuteur": 300,
-    "amendementsCosignataire": 1858,
+    "amendementsCosignataire": 1844,
     "amendementsAdoptes": 31,
     "questionsEcrites": 40,
     "propositionsLoi": 2
   },
   "PA267042": {
     "amendementsAuteur": 21,
-    "amendementsCosignataire": 1532,
+    "amendementsCosignataire": 1518,
     "amendementsAdoptes": 0,
     "questionsEcrites": 78,
     "propositionsLoi": 4
@@ -4166,7 +4166,7 @@
   },
   "PA2952": {
     "amendementsAuteur": 115,
-    "amendementsCosignataire": 1289,
+    "amendementsCosignataire": 1275,
     "amendementsAdoptes": 48,
     "questionsEcrites": 132,
     "propositionsLoi": 35
@@ -4187,7 +4187,7 @@
   },
   "PA841151": {
     "amendementsAuteur": 156,
-    "amendementsCosignataire": 1347,
+    "amendementsCosignataire": 1346,
     "amendementsAdoptes": 3,
     "questionsEcrites": 48,
     "propositionsLoi": 2
@@ -4354,7 +4354,7 @@
     "propositionsLoi": 0
   },
   "PA795402": {
-    "amendementsAuteur": 188,
+    "amendementsAuteur": 189,
     "amendementsCosignataire": 1022,
     "amendementsAdoptes": 63,
     "questionsEcrites": 5,
@@ -4382,7 +4382,7 @@
     "propositionsLoi": 1
   },
   "PA759832": {
-    "amendementsAuteur": 69,
+    "amendementsAuteur": 71,
     "amendementsCosignataire": 601,
     "amendementsAdoptes": 9,
     "questionsEcrites": 11,
@@ -4390,7 +4390,7 @@
   },
   "PA642734": {
     "amendementsAuteur": 7,
-    "amendementsCosignataire": 470,
+    "amendementsCosignataire": 456,
     "amendementsAdoptes": 0,
     "questionsEcrites": 2,
     "propositionsLoi": 1
@@ -4404,7 +4404,7 @@
   },
   "PA227089": {
     "amendementsAuteur": 188,
-    "amendementsCosignataire": 1175,
+    "amendementsCosignataire": 1161,
     "amendementsAdoptes": 42,
     "questionsEcrites": 0,
     "propositionsLoi": 1
@@ -4452,7 +4452,7 @@
     "propositionsLoi": 0
   },
   "PA795884": {
-    "amendementsAuteur": 18,
+    "amendementsAuteur": 19,
     "amendementsCosignataire": 543,
     "amendementsAdoptes": 2,
     "questionsEcrites": 0,
@@ -4488,7 +4488,7 @@
   },
   "PA841543": {
     "amendementsAuteur": 66,
-    "amendementsCosignataire": 658,
+    "amendementsCosignataire": 644,
     "amendementsAdoptes": 22,
     "questionsEcrites": 0,
     "propositionsLoi": 0
@@ -4523,7 +4523,7 @@
   },
   "PA642905": {
     "amendementsAuteur": 0,
-    "amendementsCosignataire": 85,
+    "amendementsCosignataire": 71,
     "amendementsAdoptes": 0,
     "questionsEcrites": 0,
     "propositionsLoi": 0
