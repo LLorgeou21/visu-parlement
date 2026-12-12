@@ -1,5 +1,33 @@
 [
   {
+    "numero": "10420",
+    "date": "2026-12-11",
+    "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 59 députés.",
+    "seanceRef": "RUANR5L17S2027IDS31120",
+    "dossier": "Engagement de la responsabilité du Gouvernement sur le vote, en nouvelle lecture, de la première partie du projet de loi de financement de la sécurité sociale pour 2027 de M. le Premier ministre",
+    "dossierRef": "DLR5L17N55353",
+    "typeVote": "motion de censure",
+    "resultat": "rejeté",
+    "votants": 172,
+    "pour": 172,
+    "contre": 0,
+    "abstentions": 0
+  },
+  {
+    "numero": "10419",
+    "date": "2026-12-11",
+    "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés.",
+    "seanceRef": "RUANR5L17S2027IDS31120",
+    "dossier": "Engagement de la responsabilité du Gouvernement sur le vote, en nouvelle lecture, de la première partie du projet de loi de financement de la sécurité sociale pour 2027 de M. le Premier ministre",
+    "dossierRef": "DLR5L17N55353",
+    "typeVote": "motion de censure",
+    "resultat": "rejeté",
+    "votants": 125,
+    "pour": 125,
+    "contre": 0,
+    "abstentions": 0
+  },
+  {
     "numero": "10418",
     "date": "2026-12-10",
     "titre": "l'amendement n° 9 de Mme Hamdane après l'article premier de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés (première lecture).",
