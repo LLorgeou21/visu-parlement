@@ -1,5 +1,33 @@
 [
   {
+    "numero": "10422",
+    "date": "2026-12-14",
+    "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés.",
+    "seanceRef": "RUANR5L17S2027IDS31165",
+    "dossier": "Engagement de la responsabilité du Gouvernement sur la deuxième partie et l'article liminaire du projet de loi de financement  de la sécurité sociale pour 2027 de M. le Premier ministre",
+    "dossierRef": "DLR5L17N55396",
+    "typeVote": "motion de censure",
+    "resultat": "rejeté",
+    "votants": 172,
+    "pour": 172,
+    "contre": 0,
+    "abstentions": 0
+  },
+  {
+    "numero": "10421",
+    "date": "2026-12-14",
+    "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Cyrielle Chatelain, Mme Mathilde Panot, M. Stéphane Peu et 115 députés.",
+    "seanceRef": "RUANR5L17S2027IDS31165",
+    "dossier": "Engagement de la responsabilité du Gouvernement sur la deuxième partie et l'article liminaire du projet de loi de financement  de la sécurité sociale pour 2027 de M. le Premier ministre",
+    "dossierRef": "DLR5L17N55396",
+    "typeVote": "motion de censure",
+    "resultat": "rejeté",
+    "votants": 130,
+    "pour": 130,
+    "contre": 0,
+    "abstentions": 0
+  },
+  {
     "numero": "10420",
     "date": "2026-12-11",
     "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 59 députés.",
