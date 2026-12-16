@@ -1,5 +1,19 @@
 [
   {
+    "numero": "10460",
+    "date": "2026-12-16",
+    "titre": "la motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Stéphane Peu, Mme Mathilde Panot, Mme Cyrielle Chatelain et 115 députés.",
+    "seanceRef": "RUANR5L17S2027IDS31169",
+    "dossier": "Engagement de la responsabilité du Gouvernement sur la troisième partie et l'ensemble du projet de loi de financement de la sécurité sociale pour 2027",
+    "dossierRef": "DLR5L17N55411",
+    "typeVote": "motion de censure",
+    "resultat": "rejeté",
+    "votants": 145,
+    "pour": 145,
+    "contre": 0,
+    "abstentions": 0
+  },
+  {
     "numero": "10459",
     "date": "2026-12-15",
     "titre": "l'amendement n° 226 de M. Piquemal à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture).",
